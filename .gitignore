@@ -7,3 +7,6 @@ SCREEN SHOT/
 sample/
 # T-123: Inno Setup が生成するインストーラー本体（45MB規模）。スクリプト(.iss)は追跡下に置く
 installer/*.exe
+
+# VS Code の Python 拡張が自動生成する個人設定
+.vscode/
